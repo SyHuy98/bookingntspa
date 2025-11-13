@@ -1,0 +1,161 @@
+.booking-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s;
+}
+
+.booking-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Status-based left border */
+.booking-card.pending {
+  border-left: 4px solid #FFC107;
+}
+
+.booking-card.in_progress {
+  border-left: 4px solid #2196F3;
+}
+
+.booking-card.completed {
+  border-left: 4px solid #4CAF50;
+}
+
+.booking-card.cancelled {
+  border-left: 4px solid #F44336;
+}
+
+.booking-card.no_show {
+  border-left: 4px solid #9E9E9E;
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #f5f5f5;
+}
+
+.customer-info h3 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.customer-phone {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Card Body */
+.card-body {
+  margin-bottom: 16px;
+}
+
+.info-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #555;
+  min-width: 100px;
+  font-size: 14px;
+}
+
+.info-value {
+  color: #333;
+  font-size: 14px;
+  flex: 1;
+}
+
+.time-slot {
+  font-weight: 600;
+  color: #2196F3;
+}
+
+.info-row.notes {
+  flex-direction: column;
+}
+
+.info-row.notes .info-value {
+  background: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.payment-status {
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.payment-status.paid {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.payment-status.unpaid {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+/* Card Actions */
+.card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.card-actions .btn {
+  flex: 1;
+  min-width: 120px;
+  padding: 10px 16px;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .booking-card {
+    padding: 16px;
+  }
+
+  .card-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .info-label {
+    min-width: 90px;
+    font-size: 13px;
+  }
+
+  .info-value {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-actions {
+    flex-direction: column;
+  }
+
+  .card-actions .btn {
+    width: 100%;
+  }
+}

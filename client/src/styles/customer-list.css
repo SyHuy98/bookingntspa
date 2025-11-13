@@ -1,0 +1,153 @@
+.customer-list-container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* Search Section */
+.search-section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.search-box {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 40px 14px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #E91E63;
+}
+
+.btn-clear-search {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #e0e0e0;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btn-clear-search:hover {
+  background: #bdbdbd;
+}
+
+.search-results {
+  font-size: 14px;
+  color: #666;
+}
+
+.search-results strong {
+  color: #E91E63;
+  font-weight: 600;
+}
+
+/* Table Container */
+.customers-table-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.customers-table thead {
+  background: #f5f5f5;
+}
+
+.customers-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+  white-space: nowrap;
+}
+
+.customers-table td {
+  padding: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  color: #333;
+}
+
+.customers-table tbody tr {
+  transition: background 0.2s;
+}
+
+.customers-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.customer-name {
+  font-weight: 600;
+}
+
+.name-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vip-badge {
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: white;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.rating {
+  color: #FFC107;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .customers-table-container {
+    overflow-x: scroll;
+  }
+
+  .customers-table {
+    min-width: 900px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-section {
+    padding: 16px;
+  }
+
+  .customers-table th,
+  .customers-table td {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+}

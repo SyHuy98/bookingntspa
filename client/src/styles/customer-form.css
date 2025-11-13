@@ -1,0 +1,18 @@
+/* Import modal styles from booking-form.css */
+@import './booking-form.css';
+
+/* Additional customer form specific styles */
+.customer-form .form-group input[type="tel"] {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.customer-form .form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.required {
+  color: #F44336;
+  font-weight: bold;
+}
